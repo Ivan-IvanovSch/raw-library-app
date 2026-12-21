@@ -18,6 +18,10 @@ submit.addEventListener("click", function(event) {
         error.textContent = "Invalid email address!";
         error.style.color = "red";
     }
+    else if (passwordValue.length < 6){
+        error.textContent = "Password length should be at least 6 characters"
+        error.style.color = "red";
+    }
     else {
         error.textContent = "Registration successful!";
         error.style.color = "green";
