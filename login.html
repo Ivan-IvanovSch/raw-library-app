@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Log In</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="index.html" class="navigation">Home</a>
+                <a href="register.html" class="navigation">Account</a>
+            </nav>
+        </header>
+
+        <div class="centered-container">
+            <form>
+                <div>
+                    <label for="name">Email:</label> <br>
+                    <input type="text" id="name" name="name">
+                </div>
+
+                <div>
+                    <label for="password">Password:</label> <br>
+                    <input type="password" id="password" name="password">
+                </div>
+
+                <div class="auth-actions">
+                    <button id="submit">Log in</button>
+                    <a href="register.html" class="auth-pages-switch">Don't have an account? Click here to register.</a>
+                </div>
+            </form>
+        </div>
+
+        <p id="error"></p>
+
+        <script src="login.js"></script>
+    </body>
+</html>

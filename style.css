@@ -1,0 +1,279 @@
+
+#error{
+    color:red;
+}
+
+#submit{
+    background-color: rgb(130, 100, 70);
+    color: white;
+    width: 5em;
+    height: 2em;
+    border: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+    background-color: antiquewhite;
+}
+
+header{
+    display: flex;
+    align-items: center;
+
+    height: 6vh;
+    width:100%;
+    background-color: rgb(130, 100, 70);
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 16pt;
+    padding: 16pt;
+}
+
+nav a{
+    font-size: 16pt;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+
+.centered-container form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    zoom: 1.5;
+    width: 20vw;
+    gap: 20px;
+}
+
+option{
+    background-color: rgb(150, 120, 90);
+}
+
+.stop{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 7em;
+    height: 2em;
+    background-color: rgb(130, 100, 70);
+    color: white;
+    border: 0;
+    padding: 0;
+    font-size: 14pt;
+    text-decoration: none;
+}
+
+.stopstop{
+    width: 7em;
+}
+
+
+
+
+
+
+/*HOMEPAGE*/
+
+.books-container{
+    display: grid;
+    grid-template-columns: repeat(5, 200px);
+    justify-content: space-between;
+
+    width: 80%;
+    height: 100px;
+}
+
+.book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-decoration: none;
+    margin-bottom: 2em;
+}
+
+.book-cover{
+    width: 200px;
+    aspect-ratio: 2/3;
+}
+
+.book-title{
+    max-width: 90%;
+    font-size:14pt;
+    font-weight:bolder;
+    color: black;
+}
+
+.dropdown{
+    display: flex;
+
+    width: 8rem;
+    height: 2em;
+    font-size: 12pt;
+    padding-left: 4pt;
+    background-color: rgb(130, 100, 70);
+    color: white;
+    border: 0;
+}
+
+.brat-spri{
+    display: flex;
+    flex-direction: row;
+}
+
+.container label{
+    font-size: 20pt;
+    margin-right: 8pt;
+}
+
+.container button{
+    width: 4em;
+    height: 2rem;
+    font-size: 12pt;
+    background-color: rgb(130, 100, 70);
+    color: white;
+    border: 0;
+    margin-left: 16pt;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+
+    width: 80%;
+    margin-top: 7rem;
+    margin-bottom: 3rem;
+    gap: 16pt;
+}
+
+
+
+
+/*BOOK DETAILS*/
+
+#book-details{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+
+    width: 70%;
+    margin-top: 10vh;
+}
+
+.quick-options{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    width: 80%;
+}
+
+.quick-options a button{
+    width: 5em;
+    height: 2em;
+    background-color: rgb(130, 100, 70);
+    color: white;
+    border: 0;
+    padding: 0;
+    font-size: 14pt;
+    text-decoration: none;
+}
+
+.book-information{
+    display: flex;
+    flex-direction: column;
+
+    max-width: 60%;
+    zoom: 1.5;
+}
+
+.book-information h2 {
+    color: rgb(130, 100, 70);
+}
+
+.same-line-text{
+    display: flex;
+    flex-direction: row;
+
+    gap: 4pt;
+    margin:0;
+}
+
+.details-cover{
+    width: 350px;
+    aspect-ratio: 2/3;
+}
+
+
+.centered-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.auth-pages-switch{
+    display: flex;
+    text-wrap: wrap;
+
+    max-width: 40%;
+    font-size: 8pt;
+    color: rgb(130, 100, 70)
+}
+
+.auth-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+
+
+/*CREATE EDIT PAGE*/
+
+#book-form {
+    display: flex;
+    flex-direction: column;
+
+    width: 500px;
+    max-width: 90%;
+    margin: 4em auto;
+}
+
+#book-form label {
+    font-size: 18pt;
+    margin-bottom: 2px;
+}
+
+#book-form input,
+#book-form select,
+#book-form textarea {
+    box-sizing: border-box;
+    width: 100%;
+
+    padding: 6px;
+    margin-bottom: 1.5em;
+
+    font-size: 12pt;
+    background-color: white;
+}
+
+#book-form textarea {
+    height: 180px;
+    resize: vertical;
+}

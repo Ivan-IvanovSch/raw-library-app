@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Register</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="index.html" class="navigation">Home</a>
+                <a href="register.html" class="navigation">Account</a>
+            </nav>
+        </header>
+
+        <div class="centered-container">
+            <form>
+                <div>
+                    <label for="name">Name:</label> <br>
+                    <input type="text" id="name" name="name">
+                </div>
+
+                <div>
+                    <label for="email">Email:</label> <br>
+                    <input type="email" id="email" name="email"> 
+                </div>
+
+                <div>
+                    <label for="password">Password:</label> <br>
+                    <input type="password" id="password" name="password">
+                </div>
+
+                <div>
+                    <label for="confPassword">Confirm password:</label> <br>
+                    <input type="password" id="confPassword" name="confPassword">
+                </div>
+
+                <div class="auth-actions">
+                    <button id="submit">Register</button>
+                    <a href="login.html" class="auth-pages-switch">Already have an account? Click here to log in.</a>
+                </div>
+            </form>
+        </div>
+
+        <p id="error"></p>
+
+        <script src="register.js"></script>
+    </body>
+</html>

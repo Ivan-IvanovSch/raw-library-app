@@ -1,0 +1,1 @@
+tsc.cmd script.ts --watch
