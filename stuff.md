@@ -1,1 +1,1 @@
-tsc.cmd script.ts --watch
+tsc.cmd script.ts create-edit.ts books.ts --watch

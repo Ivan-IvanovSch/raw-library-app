@@ -56,10 +56,11 @@ if(details){
             <img class="details-cover" src="${book.cover}" alt="${book.title}">
 
             <div class="book-information">
-                <h1 style="margin-bottom:0;">${book.title}</h1>
-                <div class="same-line-text">
+                <div class="title-author">
+                    <h1 style="margin-bottom:0;">${book.title}</h1>
                     <h2>${book.author}</h2>
                 </div>
+                
 
                 <div>
                     <p>${book.description}</p>

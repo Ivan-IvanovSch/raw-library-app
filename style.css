@@ -25,7 +25,7 @@ header{
     display: flex;
     align-items: center;
 
-    height: 6vh;
+    height: 8vh;
     width:100%;
     background-color: rgb(130, 100, 70);
 }
@@ -59,25 +59,6 @@ option{
     background-color: rgb(150, 120, 90);
 }
 
-.stop{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    width: 7em;
-    height: 2em;
-    background-color: rgb(130, 100, 70);
-    color: white;
-    border: 0;
-    padding: 0;
-    font-size: 14pt;
-    text-decoration: none;
-}
-
-.stopstop{
-    width: 7em;
-}
-
 
 
 
@@ -85,13 +66,20 @@ option{
 
 /*HOMEPAGE*/
 
+.searchbar{
+    margin-top: 5rem;
+    width: 40vw;
+    height: 2rem;
+}
+
 .books-container{
     display: grid;
-    grid-template-columns: repeat(5, 200px);
+    grid-template-columns: repeat(5, 13vw);
     justify-content: space-between;
 
     width: 80%;
     height: 100px;
+    margin-top: 3rem;
 }
 
 .book {
@@ -104,13 +92,13 @@ option{
 }
 
 .book-cover{
-    width: 200px;
+    width: 13vw;
     aspect-ratio: 2/3;
 }
 
 .book-title{
     max-width: 90%;
-    font-size:14pt;
+    font-size:1rem;
     font-weight:bolder;
     color: black;
 }
@@ -147,14 +135,27 @@ option{
     margin-left: 16pt;
 }
 
+.stop{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 7em;
+    height: 2em;
+    background-color: rgb(130, 100, 70);
+    color: white;
+    border: 0;
+    padding: 0;
+    font-size: 14pt;
+    text-decoration: none;
+}
+
 .container{
     display: flex;
     flex-direction: row;
     align-items: flex-end;
 
     width: 80%;
-    margin-top: 7rem;
-    margin-bottom: 3rem;
     gap: 16pt;
 }
 
@@ -169,16 +170,16 @@ option{
     justify-content: space-between;
 
     width: 70%;
-    margin-top: 10vh;
+    margin-top: 2rem;
 }
 
 .quick-options{
     display: flex;
     flex-direction: row;
-    align-items: flex-end;
     justify-content: space-between;
 
     width: 80%;
+    margin-top: 4rem;
 }
 
 .quick-options a button{
@@ -200,8 +201,29 @@ option{
     zoom: 1.5;
 }
 
-.book-information h2 {
-    color: rgb(130, 100, 70);
+.title-author{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    background-color: rgb(170, 140, 110);
+    box-shadow: -5px 5px 0px rgb(150, 120, 90);
+    padding: 10px;
+}
+
+.title-author h1 {
+    display: flex;
+    align-self: flex-start;
+
+    font-size: 20pt;
+    margin: 0;
+    color: white;
+}
+.title-author h2 {
+    font-size: 14pt;
+    font-weight: 600;
+    margin: 0;
+    color: antiquewhite;
 }
 
 .same-line-text{
@@ -213,7 +235,8 @@ option{
 }
 
 .details-cover{
-    width: 350px;
+    width: 24vw;
+    height: 36vw;
     aspect-ratio: 2/3;
 }
 
