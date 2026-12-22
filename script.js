@@ -1,11 +1,7 @@
 import { books } from "./books.js";
 const container = document.getElementById("books");
 const details = document.getElementById("book-details");
-const editLink = document.querySelector("#edit");
 const currentId = new URLSearchParams(window.location.search).get("id");
-if (editLink && currentId !== null) {
-    editLink.href = `create-edit.html?id=${currentId}`;
-}
 function load() {
     if (container) {
         container.innerHTML = "";
@@ -42,22 +38,29 @@ if (details) {
             <img class="details-cover" src="${book.cover}" alt="${book.title}">
 
             <div class="book-information">
-                <div class="title-author">
-                    <h1 style="margin-bottom:0;">${book.title}</h1>
-                    <h2>${book.author}</h2>
+                <div>
+                    <div class="title-author">
+                        <h1 style="margin-bottom:0;">${book.title}</h1>
+                        <h2>${book.author}</h2>
+                    </div>
+
+                    <div>
+                        <p>${book.description}</p>
+                    </div>
+
+                    <div class="same-line-text">
+                        <h4>Available copies: ${book.availableCount}</h4>
+                    </div>
                 </div>
                 
-
-                <div>
-                    <p>${book.description}</p>
-                </div>
-
-
-                <div class="same-line-text">
-                    <h4>Available copies: ${book.availableCount}</h4>
-                </div>  
+                <a id="edit"><button>Edit</button></a>
             </div>
+
         `;
+        const editLink = document.querySelector("#edit");
+        if (editLink && currentId !== null) {
+            editLink.href = `create-edit.html?id=${currentId}`;
+        }
     }
     else {
         details.innerHTML = "<h1>Book not found.</h1>";

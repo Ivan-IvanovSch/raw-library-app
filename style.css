@@ -170,8 +170,25 @@ option{
     justify-content: space-between;
 
     width: 70%;
-    margin-top: 2rem;
+    margin-top: 5rem;
     margin-bottom: 4rem;
+}
+
+
+#edit{
+    display: flex;
+    align-self: flex-start;
+    text-decoration: none;
+}
+
+#edit button,
+#finish button{
+    width: 4.5em;
+    height: 2em;
+    background-color: rgb(150, 120, 90);
+    color: white;
+    border: 0;
+    font-size: 12pt;
 }
 
 .quick-options{
@@ -197,6 +214,7 @@ option{
 .book-information{
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
 
     max-width: 60%;
     zoom: 1.5;
@@ -302,4 +320,8 @@ option{
 #book-form textarea {
     height: 180px;
     resize: vertical;
+}
+
+#finish{
+    zoom:1.5;
 }
