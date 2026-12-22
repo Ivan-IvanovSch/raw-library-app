@@ -57,6 +57,7 @@ nav a{
 
 option{
     background-color: rgb(150, 120, 90);
+    color: white;
 }
 
 
@@ -110,7 +111,7 @@ option{
     height: 2rem;
     font-size: 12pt;
     padding-left: 4pt;
-    background-color: rgb(130, 100, 70);
+    background-color: rgb(150, 120, 90);
     color: white;
     border: 0;
 }
@@ -129,7 +130,7 @@ option{
     width: 4em;
     height: 2rem;
     font-size: 12pt;
-    background-color: rgb(130, 100, 70);
+    background-color: rgb(150, 120, 90);
     color: white;
     border: 0;
     margin-left: 16pt;
@@ -142,7 +143,7 @@ option{
 
     width: 7rem;
     height: 2rem;
-    background-color: rgb(130, 100, 70);
+    background-color: rgb(150, 120, 90);
     color: white;
     border: 0;
     font-size: 12pt;
@@ -170,6 +171,7 @@ option{
 
     width: 70%;
     margin-top: 2rem;
+    margin-bottom: 4rem;
 }
 
 .quick-options{
@@ -184,7 +186,7 @@ option{
 .quick-options a button{
     width: 5em;
     height: 2em;
-    background-color: rgb(130, 100, 70);
+    background-color: rgb(150, 120, 90);
     color: white;
     border: 0;
     padding: 0;
@@ -234,8 +236,8 @@ option{
 }
 
 .details-cover{
-    width: 24vw;
-    height: 36vw;
+    width: 32%;
+    height: 48%;
     aspect-ratio: 2/3;
 }
 
